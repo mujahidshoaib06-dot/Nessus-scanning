@@ -174,13 +174,13 @@ The History tab shows the scan entry and its status as **Running** in the captur
 
 The Hosts tab shows one discovered host. The hostname visible in the screenshot is `www.shahzal.org`.
 
-![Nessus host discovery](assets/02-host-discovery.png)
+![Nessus host discovery](assets/02-host-discovery.jpg)
 
 ### Screenshot 3 — Vulnerability Overview
 
 The Vulnerabilities tab displays informational findings, including service detection, port-scanner and web-server-related categories in the captured view.
 
-![Nessus vulnerability overview](assets/03-vulnerability-overview.png)
+![Nessus vulnerability overview](assets/03-vulnerability-overview.jpg)
 
 > **Screenshot interpretation:** These are snapshots captured while the scan status was still shown as **Running**. They demonstrate the scan interface and findings visible at that moment; they should not be presented as a completed final report. The screenshots show informational (`INFO`) entries. They do not, by themselves, establish that a critical or exploitable vulnerability was found.
 
