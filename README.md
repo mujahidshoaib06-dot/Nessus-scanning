@@ -168,7 +168,7 @@ The following screenshots were supplied as evidence of the Nessus interface and 
 
 The History tab shows the scan entry and its status as **Running** in the captured view.
 
-![Nessus scan history](assets/01-scan-history-running.png)
+![Nessus scan history](assets/01-scan-history-running.jpg)
 
 ### Screenshot 2 — Discovered Host
 
